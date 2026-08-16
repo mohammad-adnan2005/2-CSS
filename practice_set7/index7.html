@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Practice Set 7</title>
+  <style>
+    .progress-container {
+      width: 90%;
+      height: 25px;
+      background-color: aquamarine;
+
+      border: 2px solid black;
+      border-radius: 20px;
+      position: relative;
+      left: 4%; }
+
+      .progress-bar {
+        background-color: rgb(42, 165, 48);
+        height: 100%;
+        width: 50%;
+        border-radius: 20px;
+
+        animation:animate-progress 3s 5 ;
+      }
+
+      @keyframes animate-progress {
+        from{width: 0%;}
+         to{width: 100%;}
+
+         /* yhn frpm and to ki jgh jhn pr loading line bounce krni ho tab from to ki jgh pr 0% se start krke usko aage peeche bounce kr skte h.
+         
+         uski width change krte rho jhn se b bouce krna ho.*/
+        
+
+
+      }
+
+
+  </style>
+</head>
+<body>
+  <div class="progress-container">
+    <div class="progress-bar"></div>
+  </div>
+  
+</body>
+</html>

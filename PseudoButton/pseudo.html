@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Button</title>
+  <style>
+    .pseudo {
+      background-color: aqua;
+      width: 150px;
+      height: 30px;
+      border: 2px solid black;
+      border-radius: 10px;
+    }
+    .pseudo:hover{
+      height: 30px;
+      width: 160px;
+      background-color: green;
+    }
+    /* yhn active ki priority zada h, m agr button pe click kr leta hu tb active state hi ati h, hover ni ati h, click hataunga then hover ayegi. */
+    .pseudo:active{
+      height: 30px;
+      width: 160px;
+      background-color: rgb(49, 0, 128);
+    }
+  </style>
+</head>
+<body>
+  <button class="pseudo">Learning Pseudo</button>
+  
+</body>
+</html>

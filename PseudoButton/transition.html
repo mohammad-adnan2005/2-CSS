@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Button</title>
+  <style>
+    .pseudo {
+      /* Transition Rotate:-
+      1) transform prop me rotate x/y/z dekr unke axix pr move kr skte h.
+
+      2) trans me rota ki jgh scale krne pr or (2)/half ya jo b number dene pr bttn utna hi ho jaga.
+      3) boxhover me jkr b kr skte h prop define.
+      
+      4) translate dene pr x/y/z axix pr move kr skte h, 
+      
+      iski value + me dene pr right me and nega- krne pr left me jati h, 
+      
+      or agr double value like x me 50px and y me 40px to dono side move krega bttn.
+
+      4) Skew:- skew krne pr chapta ho jata h bttn  uski value jitni px di jayegi utna hi ho jaga.
+      
+      */
+      background-color: aqua;
+      width: 150px;
+      height: 30px;
+      border: 2px solid black;
+      border-radius: 10px;
+      /* Transition Property */
+      transition: all;
+      transition-duration: 1s;
+      transition-timing-function: ease-in-out;
+      transition-delay: 0s;
+      /* transition prop sari ek me b de skte h  */
+    }
+    .pseudo:hover{
+      height: 30px;
+      width: 160px;
+      background-color: green;
+    
+    }
+    
+    .pseudo:active{
+      height: 30px;
+      width: 160px;
+      background-color: rgb(49, 0, 128);
+    }
+  </style>
+</head>
+<body>
+  <button class="pseudo">Learning Pseudo</button>
+  
+</body>
+</html>

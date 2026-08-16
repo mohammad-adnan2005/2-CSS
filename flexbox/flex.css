@@ -1,0 +1,67 @@
+ *{
+      margin: 0;
+    padding: 0;}
+
+    #box1 {
+      background-color: blue;
+    }
+    #box3 {
+      background-color: rgb(255, 0, 162);
+      align-self: center;
+      /*  1) align self specific box ko top and bottom kr skte h.
+      
+      2) felx shrink kr skte h means ya to box small ya big rahega baki sb change hote rhenge.
+      
+      3) flex grow se sb box equal wrp honge
+      
+      4) order prop dekr box ka actual order change kr skte h 
+      like 1,2,3,4 h to hum 4 ko order 2 dekr 4 box ko 2 ki jgh pr rkh denge
+      
+      5) grid row/column kisi b box ka step change kr ske h means 2/2 yani dusra row dusra column me box 1 adjust krdo
+      
+      
+      */
+    }
+    #box2 {
+      background-color: rgb(0, 255, 4);
+    }
+    #box4 {
+      background-color: rgb(221, 255, 0);
+    }
+    #container{
+      width: 600px;
+      border: 3px rgb(23, 22, 22);
+      margin: 20px;
+      padding: 10px;
+      height: 600px;
+      background-color: rgb(180, 239, 239);
+      margin: 5px;
+      display: flex;
+      flex-direction: row;
+      justify-content: space-around;
+      /* 0) ye sari prop container pr use hongi.
+      
+      1) ye flexbox ki property hoti h.
+
+      2)justyfy end kia to end me pahuch gya container but start hindi ki trh hua na ki urdu ki trh.
+
+      3) yhn pr or b bahut c pro ati h jise hum use kr skte h like space around,evenly space,end.
+
+      4) flex wrap b kr skte h like 4 box h ek neeche b kr skte h
+
+      5) top to bottom me align item use hota h.
+
+      6) align content use krenge assume hmne 8 box liye unhe wrap kiya then boxes zada gap k sath wrap honge us wrap ko kam krne yani ek box k neeche dusra box lagane k liye align content ka use hoga.
+       */
+    }
+    .box{
+      height: 50px;
+      width: 50px;
+      border:3px solid;
+      padding: 10px;
+      margin: 5px;
+
+    }
+    #hedding{
+      text-align: center;
+    }
